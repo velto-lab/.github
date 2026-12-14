@@ -23,7 +23,7 @@ We develop full-stack robotics solutions and publish open scientific work — sp
 
 | Project | Summary | Status |
 | :--- | :--- | :--- |
-| **[M.2 Key E GPIO Dev Module (STM32H7R3)](https://github.com/velto-lab/M2-H7R3-DEV-v1.0)** | Compact M.2 Key E I/O and motion controller board for pairing off-the-shelf compute with a real-time MCU. | `Rev 1.0 — Bring-up` |
+| **[M.2 Key E GPIO Dev Module (STM32H7R3)](https://github.com/velto-lab/M2-H7R3-DEV-v1.0)** | Compact M.2 Key E I/O and motion controller board for pairing off-the-shelf compute with a real-time MCU. | `Rev 1.1 — Bring-up` |
 | **Terrain Mapping & Traversability Module** | Full terrain mapping and traversability analysis for navigating uneven, unstructured ground. | `In development` |
 | **Custom MuJoCo Extensions** | Engine customisations, plugins, and tooling adapting MuJoCo to our hardware and simulation workflows. | `In development` |
 | **Bipedal Robot Platform** | Open bipedal robot spanning mechanical design, custom electronics, actuation, and locomotion control. | `In development` |
